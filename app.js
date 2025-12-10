@@ -19,10 +19,10 @@ function loginAnonymously() {
     .catch((err) => alert("Login error: " + err.message));
 }
 
-// Dummy vessels – you can replace with real list later
+// Real vessels – updated as requested
 function loadVessels() {
   const select = document.getElementById("vesselSelect");
-  const vessels = ["MV Ocean Star", "MV Pacific Dawn", "MV Atlantic Queen", "MV Sea Breeze"];
+  const vessels = ["Eva Carlton", "Asturcon", "Eva Bright", "Nordic Malmoe"];
   vessels.forEach(v => {
     let opt = document.createElement("option");
     opt.value = v;
